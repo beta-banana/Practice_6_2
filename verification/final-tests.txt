@@ -1,0 +1,113 @@
+Start testing: Dec 02 13:54 MSK
+----------------------------------------------------------
+1/4 Testing: protocol
+1/4 Test: protocol
+Command: "/Users/egor_beskodarov/Documents/ChatGPT/ПО ОНИ/Practical_06_SafeProtocolStation/build/ProtocolTests"
+Directory: /Users/egor_beskodarov/Documents/ChatGPT/ПО ОНИ/Practical_06_SafeProtocolStation/build
+"protocol" start time: Dec 02 13:54 MSK
+Output:
+----------------------------------------------------------
+********* Start testing of ProtocolTests *********
+Config: Using QtTest library 6.11.2, Qt 6.11.2 (arm64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 16.0.0 (clang-1600.0.26.3)), macos 15.8.1
+PASS   : ProtocolTests::initTestCase()
+PASS   : ProtocolTests::knownCrc()
+PASS   : ProtocolTests::frameRoundtrip()
+PASS   : ProtocolTests::damagedFrame()
+PASS   : ProtocolTests::invalidLengthAndVersion()
+PASS   : ProtocolTests::payloadBoundaries()
+PASS   : ProtocolTests::cleanupTestCase()
+Totals: 7 passed, 0 failed, 0 skipped, 0 blacklisted, 1ms
+********* Finished testing of ProtocolTests *********
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"protocol" end time: Dec 02 13:54 MSK
+"protocol" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/4 Testing: safety
+2/4 Test: safety
+Command: "/Users/egor_beskodarov/Documents/ChatGPT/ПО ОНИ/Practical_06_SafeProtocolStation/build/SafetyTests"
+Directory: /Users/egor_beskodarov/Documents/ChatGPT/ПО ОНИ/Practical_06_SafeProtocolStation/build
+"safety" start time: Dec 02 13:54 MSK
+Output:
+----------------------------------------------------------
+********* Start testing of SafetyTests *********
+Config: Using QtTest library 6.11.2, Qt 6.11.2 (arm64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 16.0.0 (clang-1600.0.26.3)), macos 15.8.1
+PASS   : SafetyTests::initTestCase()
+PASS   : SafetyTests::forbiddenTransitions()
+PASS   : SafetyTests::emergencyStopDuringReturnAndLanding()
+PASS   : SafetyTests::validationKeepsLastGoodValue()
+PASS   : SafetyTests::linkHierarchy()
+PASS   : SafetyTests::exactlyThreeAttempts()
+PASS   : SafetyTests::ackCancelsRetriesAndLateAckIgnored()
+PASS   : SafetyTests::takeoffTimerAndCancellation()
+PASS   : SafetyTests::cleanupTestCase()
+Totals: 9 passed, 0 failed, 0 skipped, 0 blacklisted, 37209ms
+********* Finished testing of SafetyTests *********
+<end of output>
+Test time =  37.22 sec
+----------------------------------------------------------
+Test Passed.
+"safety" end time: Dec 02 13:54 MSK
+"safety" time elapsed: 00:00:37
+----------------------------------------------------------
+
+3/4 Testing: scenarios
+3/4 Test: scenarios
+Command: "/Users/egor_beskodarov/Documents/ChatGPT/ПО ОНИ/Practical_06_SafeProtocolStation/build/ScenarioTests"
+Directory: /Users/egor_beskodarov/Documents/ChatGPT/ПО ОНИ/Practical_06_SafeProtocolStation/build
+"scenarios" start time: Dec 02 13:54 MSK
+Output:
+----------------------------------------------------------
+********* Start testing of Scenarios *********
+Config: Using QtTest library 6.11.2, Qt 6.11.2 (arm64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 16.0.0 (clang-1600.0.26.3)), macos 15.8.1
+PASS   : Scenarios::initTestCase()
+PASS   : Scenarios::initialAndForbidden()
+PASS   : Scenarios::validationCrcAndQuarantine()
+PASS   : Scenarios::commandsAndFaultLanding()
+PASS   : Scenarios::threeAttemptsAndRollback()
+PASS   : Scenarios::degradedPolicyAndRecovery()
+PASS   : Scenarios::retryArmAfterLostAckAndFaultOnGround()
+PASS   : Scenarios::landingWhenBoardAlreadyOnGround()
+PASS   : Scenarios::lostLandingAckCanBeRecovered()
+PASS   : Scenarios::staleMeasurementCannotEnableCriticalCommand()
+PASS   : Scenarios::sequenceWrapDuplicatesAndLoss()
+PASS   : Scenarios::cleanupTestCase()
+Totals: 12 passed, 0 failed, 0 skipped, 0 blacklisted, 30158ms
+********* Finished testing of Scenarios *********
+<end of output>
+Test time =  30.19 sec
+----------------------------------------------------------
+Test Passed.
+"scenarios" end time: Dec 02 13:55 MSK
+"scenarios" time elapsed: 00:00:30
+----------------------------------------------------------
+
+4/4 Testing: dashboard
+4/4 Test: dashboard
+Command: "/Users/egor_beskodarov/Documents/ChatGPT/ПО ОНИ/Practical_06_SafeProtocolStation/build/DashboardTests"
+Directory: /Users/egor_beskodarov/Documents/ChatGPT/ПО ОНИ/Practical_06_SafeProtocolStation/build
+"dashboard" start time: Dec 02 13:55 MSK
+Output:
+----------------------------------------------------------
+********* Start testing of DashboardTests *********
+Config: Using QtTest library 6.11.2, Qt 6.11.2 (arm64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 16.0.0 (clang-1600.0.26.3)), macos 15.8.1
+PASS   : DashboardTests::initTestCase()
+QWARN  : DashboardTests::operatorScenario() qt.qpa.fonts: Populating font family aliases took 82 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+QWARN  : DashboardTests::operatorScenario() This plugin does not support propagateSizeHints()
+QWARN  : DashboardTests::operatorScenario() This plugin does not support raise()
+PASS   : DashboardTests::operatorScenario()
+PASS   : DashboardTests::cleanupTestCase()
+Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 6676ms
+********* Finished testing of DashboardTests *********
+<end of output>
+Test time =   7.78 sec
+----------------------------------------------------------
+Test Passed.
+"dashboard" end time: Dec 02 13:55 MSK
+"dashboard" time elapsed: 00:00:07
+----------------------------------------------------------
+
+End testing: Dec 02 13:55 MSK

@@ -1,0 +1,14 @@
+Internal ctest changing into directory: /Users/egor_beskodarov/Documents/ChatGPT/ПО ОНИ/Practical_06_SafeProtocolStation/build
+Test project /Users/egor_beskodarov/Documents/ChatGPT/ПО ОНИ/Practical_06_SafeProtocolStation/build
+    Start 1: protocol
+1/4 Test #1: protocol .........................   Passed    0.27 sec
+    Start 2: safety
+2/4 Test #2: safety ...........................   Passed   37.51 sec
+    Start 3: scenarios
+3/4 Test #3: scenarios ........................   Passed   30.37 sec
+    Start 4: dashboard
+4/4 Test #4: dashboard ........................   Passed    7.06 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =  75.22 sec
